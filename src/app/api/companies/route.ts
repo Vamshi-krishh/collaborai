@@ -1,0 +1,1 @@
+// GET: Fetch all companies
